@@ -1,16 +1,15 @@
-## Hi there 👋
+# Yo, I'm AstroWave94 🌿
 
-<!--
-**AstroWave94/AstroWave94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Product engineer.
 
-Here are some ideas to get you started:
+Greetings! Exploring AI/ML. Mostly Haskell. Slovak & French speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few things about me:** Product engineer · C.
+
+**Away from the keyboard:** Into sci-fi movies. Always up for a good book recommendation.
+
+**Currently:** Learning R and JavaScript; Exploring automation; Building a browser extension.
+
+**Off the clock:** I learned Git before I learned HTML.
+
+**Things I build with:** Python & PyTorch, Rust, C#, C & Linux, Kotlin, Python
